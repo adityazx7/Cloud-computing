@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Nova Sound Wireless Headphones",
+    "price": 129.99,
+    "description": "Experience premium audio with hybrid active noise cancellation, 40-hour battery life, and ultra-comfortable memory foam earcups.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&auto=format&fit=crop&q=80",
+    "category": "Electronics",
+    "rating": {
+      "rate": 4.8,
+      "count": 128
+    }
+  },
+  {
+    "id": 2,
+    "name": "Minimalist Leather Backpack",
+    "price": 89.50,
+    "description": "Handcrafted from full-grain water-resistant leather. Designed to fit up to a 16-inch laptop with dedicated compartments for smart organization.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&auto=format&fit=crop&q=80",
+    "category": "Accessories",
+    "rating": {
+      "rate": 4.6,
+      "count": 95
+    }
+  },
+  {
+    "id": 3,
+    "name": "Chronos Steel Chronograph Watch",
+    "price": 199.00,
+    "description": "An elegant timepiece featuring Japanese quartz movement, scratch-resistant sapphire glass, and a solid stainless steel link bracelet.",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&auto=format&fit=crop&q=80",
+    "category": "Accessories",
+    "rating": {
+      "rate": 4.7,
+      "count": 64
+    }
+  },
+  {
+    "id": 4,
+    "name": "AeroFoam Ergonomic Office Chair",
+    "price": 249.99,
+    "description": "Engineered for maximum comfort and spine support. Features fully adjustable 3D armrests, breathable mesh back, and tilt lock mechanism.",
+    "image": "https://images.unsplash.com/photo-1505797149-43b0069ec26b?w=600&auto=format&fit=crop&q=80",
+    "category": "Furniture",
+    "rating": {
+      "rate": 4.5,
+      "count": 142
+    }
+  },
+  {
+    "id": 5,
+    "name": "Lumina RGB Mechanical Keyboard",
+    "price": 79.99,
+    "description": "Ultra-responsive tactile red switches, customizable per-key RGB backlighting, and a premium brushed aluminum top frame.",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&auto=format&fit=crop&q=80",
+    "category": "Electronics",
+    "rating": {
+      "rate": 4.9,
+      "count": 210
+    }
+  },
+  {
+    "id": 6,
+    "name": "HydroShield Insulated Flask (32oz)",
+    "price": 34.99,
+    "description": "Double-wall vacuum insulation keeps beverages ice-cold for 24 hours or piping hot for 12. Made from 18/8 food-grade stainless steel.",
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600&auto=format&fit=crop&q=80",
+    "category": "Home & Kitchen",
+    "rating": {
+      "rate": 4.4,
+      "count": 350
+    }
+  },
+  {
+    "id": 7,
+    "name": "Solstice Ceramic Coffee Mug",
+    "price": 18.00,
+    "description": "Hand-thrown pottery style coffee mug. Unique speckled glaze finish and ergonomic handle make it your perfect morning companion.",
+    "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=600&auto=format&fit=crop&q=80",
+    "category": "Home & Kitchen",
+    "rating": {
+      "rate": 4.8,
+      "count": 87
+    }
+  },
+  {
+    "id": 8,
+    "name": "Apex Performance Running Shoes",
+    "price": 115.00,
+    "description": "Breathable knit upper with high-rebound responsive midsole cushioning for dynamic energy return. Perfect for marathons or daily walks.",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&auto=format&fit=crop&q=80",
+    "category": "Fitness",
+    "rating": {
+      "rate": 4.6,
+      "count": 174
+    }
+  },
+  {
+    "id": 9,
+    "name": "FocusPro Noise-Isolating Earbuds",
+    "price": 59.99,
+    "description": "Compact wireless earbuds with deep bass, IPX7 waterproof rating, and a smart charging case providing up to 24 hours of total playback.",
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&auto=format&fit=crop&q=80",
+    "category": "Electronics",
+    "rating": {
+      "rate": 4.3,
+      "count": 89
+    }
+  },
+  {
+    "id": 10,
+    "name": "Modernist Wooden Coffee Table",
+    "price": 149.00,
+    "description": "Mid-century modern aesthetic, crafted from solid oak wood. Smooth rounded edges and solid tapered legs fit beautifully in any living room.",
+    "image": "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=600&auto=format&fit=crop&q=80",
+    "category": "Furniture",
+    "rating": {
+      "rate": 4.5,
+      "count": 41
+    }
+  },
+  {
+    "id": 11,
+    "name": "VeloFit Smart Fitness Band",
+    "price": 45.00,
+    "description": "Track steps, sleep stages, heart rate, and blood oxygen saturation. Vibrant color touchscreen with up to 10 days of battery life.",
+    "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=600&auto=format&fit=crop&q=80",
+    "category": "Fitness",
+    "rating": {
+      "rate": 4.2,
+      "count": 133
+    }
+  },
+  {
+    "id": 12,
+    "name": "Urban Canvas Tote Bag",
+    "price": 28.00,
+    "description": "Heavy-duty canvas material with reinforced handles and interior zip pocket. Perfect for grocery runs, beach days, or daily commutes.",
+    "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&auto=format&fit=crop&q=80",
+    "category": "Accessories",
+    "rating": {
+      "rate": 4.7,
+      "count": 76
+    }
+  }
+]
